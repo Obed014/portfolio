@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Obed Sanon — Portfolio</title>
+  <meta name="description" content="Juriste d'entreprise, enseignant et chercheur en philosophie et transculturalité à Port-au-Prince, Haïti." />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --text: #1c1d20;
+      --muted: #5a5f69;
+      --border: #e5e4df;
+      --accent: #1f3a52;
+      --accent-soft: #edf2f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .container { max-width: 820px; margin: 0 auto; padding: 3.5rem 1.5rem 5rem; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+      margin-bottom: 2.5rem;
+    }
+    h1 { font-size: 2.3rem; font-weight: 700; letter-spacing: -0.02em; color: var(--accent); margin-bottom: 0.4rem; }
+    .subtitle { font-size: 1.05rem; color: var(--muted); margin-bottom: 0.25rem; }
+    .location { font-size: 0.92rem; color: var(--muted); }
+    .bio {
+      margin-top: 1.25rem;
+      background: var(--surface);
+      border-left: 3px solid var(--accent);
+      padding: 1rem 1.25rem;
+      font-size: 0.98rem;
+    }
+    section { margin-bottom: 2.75rem; }
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.4rem;
+      margin-bottom: 1.1rem;
+      letter-spacing: -0.01em;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1rem 1.15rem;
+    }
+    .card h3 { font-size: 0.98rem; color: var(--accent); margin-bottom: 0.3rem; }
+    .card p { font-size: 0.92rem; color: var(--text); }
+    .item { margin-bottom: 1.2rem; }
+    .item-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
+    .item-title { font-weight: 700; font-size: 1rem; }
+    .item-meta { font-size: 0.85rem; color: var(--muted); }
+    .item-desc { font-size: 0.94rem; margin-top: 0.2rem; color: #2f333a; }
+    .filters { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .contrib-list { display: flex; flex-direction: column; gap: 0.75rem; }
+    .contrib-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.9rem 1.1rem;
+    }
+    .badges { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.35rem; }
+    .badge {
+      font-size: 0.75rem;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .badge.prep { background: #f5efe6; color: #7a541d; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; }
+    a:hover { border-bottom-color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Obed Sanon</h1>
+      <p class="subtitle sans">Juriste d'entreprise · Enseignant · Chercheur en philosophie et transculturalité</p>
+      <p class="location sans">Port-au-Prince, Haïti</p>
+      <p class="bio">
+        À la croisée du droit, de la philosophie et de la pédagogie critique, mon travail s'attache à analyser les normes, les institutions et les asymétries qui structurent la vie sociale, médicale et politique en Haïti. Lauréat du concours d'entrée en Master 2 de <em>Philosophie et Transculturalité</em> (ENS / Université Paris 8), juriste d'entreprise chez Heartbook et enseignant en citoyenneté et leadership au HELP, je conçois des outils d'analyse rigoureux, des dispositifs pédagogiques et des textes éditoriaux ancrés dans le réel.
+      </p>
+    </header>
+
+    <section>
+      <h2>Domaines d'expertise</h2>
+      <div class="grid-2 sans">
+        <div class="card">
+          <h3>Droit des contrats & conformité</h3>
+          <p>Rédaction, révision et analyse de contrats commerciaux, de partenariat, de confidentialité et de travail ; protection des données.</p>
+        </div>
+        <div class="card">
+          <h3>Recherche & édition scientifique</h3>
+          <p>Épistémologie politique, philosophie kantienne, droit médical et transculturalité ; direction éditoriale et évaluation par les pairs.</p>
+        </div>
+        <div class="card">
+          <h3>Pédagogie critique & méthodologie</h3>
+          <p>Enseignement universitaire (citoyenneté, leadership, esprit critique), encadrement de projets étudiants et formation Zotero / LaTeX.</p>
+        </div>
+        <div class="card">
+          <h3>Humanitaire & redevabilité</h3>
+          <p>Coordination de projets communautaires, mécanismes de plaintes et de redevabilité (AAP), suivi de transferts monétaires.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Expériences clés</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Juriste d'entreprise — Heartbook</span>
+          <span class="item-meta sans">Depuis sept. 2021 · Port-au-Prince</span>
+        </div>
+        <p class="item-desc">Rédaction et révision de contrats (commerciaux, de partenariat, de confidentialité, de travail), conseil à la direction en matière de conformité réglementaire et de protection des données.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Enseignant en Citoyenneté et Leadership — HELP</span>
+          <span class="item-meta sans">Depuis sept. 2024 · Port-au-Prince</span>
+        </div>
+        <p class="item-desc">Cours de 3e et 4e années, animation du club de débat, supervision de projets étudiants (PRISE et Angajé), ateliers d'esprit critique (Port-au-Prince et Les Cayes, sept. 2026).</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Assistant d'enseignement doctoral — ENS (UEH)</span>
+          <span class="item-meta sans">Depuis nov. 2026</span>
+        </div>
+        <p class="item-desc">Assistanat d'enseignement hebdomadaire dans le cadre du parcours de Master 2.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Directeur de publication — GRAPHILO</span>
+          <span class="item-meta sans">Revue académique de philosophie</span>
+        </div>
+        <p class="item-desc">Pilotage de la politique éditoriale et de l'évaluation par les pairs ; organisation d'un club de lecture mensuel et d'un cycle de conférences universitaires.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Point focal & Agent de terrain — Mercy Corps</span>
+          <span class="item-meta sans">Sept. 2023 – juin 2024 · Delmas</span>
+        </div>
+        <p class="item-desc">Coordination de projets communautaires (programme RELE), supervision de transferts monétaires et gestion d'un mécanisme de plaintes et de redevabilité (45 dossiers traités).</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Stagiaire institutionnel — CNMP</span>
+          <span class="item-meta sans">Janv. 2024</span>
+        </div>
+        <p class="item-desc">Stage à la Commission Nationale des Marchés Publics en tant que 1er Lauréat du Prix Joseph François Robert Marcello (déc. 2023).</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contributions académiques</h2>
+      <div class="filters sans" role="tablist" aria-label="Filtrer les contributions">
+        <button class="filter-btn active" data-filter="all">Toutes</button>
+        <button class="filter-btn" data-filter="done">Publiées & Présentées</button>
+        <button class="filter-btn" data-filter="prep">En préparation</button>
+      </div>
+      <div id="contrib-list" class="contrib-list"></div>
+    </section>
+
+    <section>
+      <h2>Formation, Certifications & Distinctions</h2>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Master 2 en Philosophie et Transculturalité</span>
+          <span class="item-meta sans">Depuis déc. 2024 · ENS (UEH) / Université Paris 8</span>
+        </div>
+        <p class="item-desc">1er lauréat du concours d'admission et 1er de la promotion de Master 1.</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Diplôme de Normalien Supérieur en Philosophie</span>
+          <span class="item-meta sans">2023 · ENS (UEH)</span>
+        </div>
+        <p class="item-desc">Mémoire : <em>Kant et le problème de la chose en soi</em> (mention Bien).</p>
+      </div>
+      <div class="item">
+        <div class="item-head">
+          <span class="item-title">Licence en Sciences Juridiques et Politiques</span>
+          <span class="item-meta sans">2022 · UNIFA</span>
+        </div>
+        <p class="item-desc">Spécialisation droit des affaires et des contrats. Mémoire : <em>Analyse de la prise en compte du consentement dans la relation médecin-patient en Haïti</em>.</p>
+      </div>
+      <div class="item">
+        <p class="item-desc"><strong>Distinctions :</strong> 1er Lauréat du Prix Joseph François Robert Marcello (déc. 2023) · 2e Lauréat du concours de dissertation de la Fondation ALMA (sept. 2021).</p>
+        <p class="item-desc" style="margin-top:0.35rem;"><strong>Certifications :</strong> Transferts monétaires (Mercy Corps, 2024) · Droits des données (Calp Network / Kaya, 2024) · Histoire de l'humanitaire (Save the Children / Kaya, 2024) · Relations binationales Haïti–République dominicaine (Université Quisqueya / OIM, 2022).</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Langues & Outils</h2>
+      <p class="item-desc"><strong>Langues :</strong> Créole haïtien (natif) · Français (bilingue) · Anglais (compréhension écrite de base) · Espagnol (débutant).</p>
+      <p class="item-desc" style="margin-top:0.35rem;"><strong>Outils :</strong> LaTeX (TeXmaker / MiKTeX), Zotero, Microsoft 365, Moodle, Notion, HTML/CSS/JavaScript, Node.js, React, Git/GitHub.</p>
+    </section>
+
+    <footer class="sans">
+      © <span id="year"></span> Obed Sanon — Portfolio hébergé gratuitement sur GitHub Pages
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const listEl = document.getElementById('contrib-list');
+    let allItems = [];
+
+    function render(filter = 'all') {
+      const filtered = allItems.filter(item => {
+        if (filter === 'done') return item.status === 'Publié' || item.status === 'Présenté';
+        if (filter === 'prep') return item.status === 'En préparation';
+        return true;
+      });
+      if (!filtered.length) {
+        listEl.innerHTML = '<p class="item-meta sans">Aucune entrée dans cette catégorie.</p>';
+        return;
+      }
+      listEl.innerHTML = filtered.map(item => `
+        <div class="contrib-item">
+          <div class="item-head">
+            <span class="item-title">${item.link ? `<a href="${item.link}" target="_blank" rel="noopener">${item.title}</a>` : item.title}</span>
+            <span class="item-meta sans">${item.year || ''}</span>
+          </div>
+          ${item.venue ? `<p class="item-desc">${item.venue}${item.notes ? ' — ' + item.notes : ''}</p>` : ''}
+          <div class="badges sans">
+            <span class="badge">${item.type}</span>
+            <span class="badge ${item.status === 'En préparation' ? 'prep' : ''}">${item.status}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        render(btn.dataset.filter);
+      });
+    });
+
+    fetch('contributions.json')
+      .then(r => r.json())
+      .then(data => { allItems = data; render('all'); })
+      .catch(() => {
+        listEl.innerHTML = '<p class="item-meta sans">Impossible de charger contributions.json (vérifie que le fichier est bien dans le même dossier).</p>';
+      });
+  </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+media: assets
+content:
+  - name: contributions
+    label: Contributions académiques
+    type: file
+    path: contributions.json
+    fields:
+      - name: title
+        label: Titre
+        type: string
+        required: true
+      - name: type
+        label: Type
+        type: select
+        options:
+          values: [Communication, Article, Mémoire, Atelier, Ouvrage, Manuscrit]
+      - name: status
+        label: Statut
+        type: select
+        options:
+          values: [Publié, Présenté, En préparation]
+      - name: year
+        label: Année
+        type: string
+      - name: venue
+        label: Cadre / Revue / Colloque
+        type: string
+      - name: link
+        label: Lien / PDF
+        type: string
+      - name: notes
+        label: Notes
+        type: string
